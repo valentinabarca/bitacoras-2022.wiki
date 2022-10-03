@@ -5,3 +5,6 @@ Esta semana logramos terminar la capacitación de la semana pasada y realizar el
 
 ### Código
 Acá están los códigos de esta semana
+* [Recibe la información del joystick](https://github.com/anquilosaurus08/desafios_2022/blob/6c2f282d457662bc16b0f8b81235057ceb11b315/src/niue2.py)
+* [Recibe información de los nodos y la manda al duckiebot](https://github.com/anquilosaurus08/desafios_2022/blob/6c2f282d457662bc16b0f8b81235057ceb11b315/src/niuetemplate.py)
+* [Detecta a los patos y manda la distancia](https://github.com/anquilosaurus08/desafios_2022/blob/6c2f282d457662bc16b0f8b81235057ceb11b315/src/template_cv2_cap6.py)

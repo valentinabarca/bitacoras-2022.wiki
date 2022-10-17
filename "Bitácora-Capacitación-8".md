@@ -1,0 +1,4 @@
+# Bitácora Capacitación 8
+En esta semana nos mostraron los proyectos a elegir y terminamos los desafíos que teníamos pendientes, como grupo decidimos presentar el **Proyecto Bomba** por lo que dedicamos casi toda la clase en preparar un video demostrativo (hasta la fecha ha sido nuestra mayor obra de arte) para convencer al equipo docente de aprobarlo. En cuanto a los desafíos incompletos solo nos faltaban los de machine learning y de automatización, ambos teniendo soluciones simples como utilizar el archivo correcto y calibrar ciertos valores por lo terminamos rápidamente.
+
+[Video Proyecto Bomba](https://discord.com/channels/726145557583888395/1004147236244037673/1029429031076118638)
